@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>mastafa_frsh</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090909;color:white;font-family:Arial,Tahoma}
+header{padding:25px;display:flex;justify-content:space-between;border-bottom:1px solid #40351e}
+h1,.gold{color:#e3bd68}
+button{background:#dfb95e;color:#111;border:0;padding:13px 22px;border-radius:12px;font-weight:bold}
+main{max-width:900px;margin:45px auto;padding:20px;text-align:center}
+h1{font-size:40px}
+p{color:#bbb;line-height:2}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:35px}
+.card{background:#151515;border:1px solid #5a4827;border-radius:18px;padding:25px;text-align:right}
+.card h2{color:#e3bd68}
+.tag{color:#e3bd68;border:1px solid #5a4827;padding:8px;border-radius:20px;display:inline-block}
+@media(max-width:500px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<strong class="gold">mastafa_frsh</strong>
+<button onclick="alert('تسجيل الدخول قريباً')">تسجيل الدخول</button>
+</header>
+<main>
+<span class="tag">عالم الذكاء الاصطناعي</span>
+<h1>مرحباً بك في <span class="gold">mastafa_frsh</span></h1>
+<p>منصتك الذكية للصور والفيديو والكتابة والترجمة والتعلم.</p>
+<div class="grid">
+<div class="card"><h2>✧ توليد الصور</h2><p>حوّل وصفك وأفكارك إلى صور إبداعية.</p><span class="tag">مجاني محدود</span></div>
+<div class="card"><h2>▣ إنشاء الفيديو</h2><p>أنشئ أفكار ومشاهد للفيديو.</p><span class="tag">للمشتركين</span></div>
+<div class="card"><h2>✎ كتابة النصوص</h2><p>اكتب المقالات والرسائل.</p><span class="tag">مجاني محدود</span></div>
+<div class="card"><h2>文 الترجمة</h2><p>ترجمة النصوص واللغات.</p><span class="tag">مجاني محدود</span></div>
+<div class="card"><h2>⌘ حل الأسئلة</h2><p>شرح الأسئلة التعليمية.</p><span class="tag">مجاني محدود</span></div>
+<div class="card"><h2>◈ المساعد الذكي</h2><p>مساعدك الشخصي بالذكاء الاصطناعي.</p><span class="tag">مجاني محدود</span></div>
+</div>
+</main>
+</body>
+</html>
